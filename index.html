@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>115 AI推動實務種子人才研習班（第2期）簡報分析彙整表</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,"Microsoft JhengHei",sans-serif;font-size:13px;color:#0b0b0b;background:#f5f5f3;padding:16px}
+h1{font-size:18px;font-weight:600;margin-bottom:4px;color:#1F4E79}
+.subtitle{font-size:12px;color:#52514e;margin-bottom:12px}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.stat{background:#fff;border:1px solid #ddd;border-radius:8px;padding:10px 14px;text-align:center}
+.stat-n{font-size:22px;font-weight:600}
+.stat-l{font-size:11px;color:#666;margin-top:2px}
+.filter-row{display:flex;gap:10px;margin-bottom:10px;flex-wrap:wrap;align-items:center}
+.filter-row label{font-size:12px;color:#444}
+select{font-size:12px;padding:5px 8px;border-radius:6px;border:1px solid #ccc;background:#fff;cursor:pointer}
+.count{font-size:12px;color:#888;margin-left:6px}
+.scroll-wrap{overflow-x:auto;border:1px solid #ccc;border-radius:10px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:12px;min-width:1200px}
+thead th{background:#1F4E79;color:#fff;padding:9px 7px;text-align:left;font-size:11px;font-weight:600;white-space:nowrap;border-right:1px solid #2a5c8a}
+thead th:last-child{border-right:none}
+tbody tr{border-bottom:1px solid #e5e5e5}
+tbody tr:hover{background:#f0f4fa}
+tbody td{padding:8px 7px;vertical-align:top;line-height:1.55;border-right:1px solid #ebebeb}
+tbody td:last-child{border-right:none}
+.td-id{font-weight:700;color:#1F4E79;font-size:11px}
+.td-org{font-size:11px;color:#666;margin-top:2px}
+.td-topic{font-weight:600;font-size:12px}
+.tag{display:inline-block;padding:2px 7px;border-radius:4px;font-size:10px;font-weight:600;white-space:nowrap}
+.badge-low{background:#C6EFCE;color:#276221}
+.badge-mid{background:#FFEB9C;color:#9C5700}
+.badge-high{background:#FFC7CE;color:#9C0006}
+.cat-知識管理{background:#dbeeff;color:#0a4a8a}
+.cat-流程自動化{background:#ede9fe;color:#4c2aa0}
+.cat-智慧審查{background:#d4edda;color:#1a5c2e}
+.cat-輿情監測{background:#fff3cd;color:#7a4f00}
+.cat-健康安全{background:#d1f2eb;color:#0a5540}
+.cat-交通安全{background:#fde8e8;color:#8b1a1a}
+.cat-智慧客服{background:#fce4ec;color:#7a1030}
+ul.notes{padding:0;list-style:none}
+ul.notes li{padding:2px 0;font-size:11px;line-height:1.4}
+ul.notes.diff li::before{content:"⚠ ";color:#c67c00}
+ul.notes.sol li::before{content:"✓ ";color:#2a7a2a}
+ul.notes.fire li::before{content:"🔴 "}
+.section-label{background:#e8edf5;color:#1F4E79;font-size:10px;font-weight:700;padding:2px 6px;border-radius:3px;margin-bottom:4px;display:inline-block}
+tr.group-header td{background:#f0f4fa;font-weight:700;font-size:12px;color:#1F4E79;padding:6px 8px}
+.hidden{display:none}
+@media print{body{background:#fff;padding:0} .filter-row{display:none} .scroll-wrap{border:none}}
+</style>
+</head>
+<body>
+
+<h1>115 AI推動實務種子人才研習班（第2期）簡報分析彙整表</h1>
+<p class="subtitle">共35份簡報 · 31份納入分析 · 困難點評估 + 建議解決方案 + 消防局類推適用業務</p>
+<div style="display:flex;gap:10px;margin:8px 0 4px;flex-wrap:wrap">
+  <a href="https://drive.google.com/drive/u/0/folders/1wtvbHcF5cJq-QZVNDc0WJGLieSUEiD8W" target="_blank" style="display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:#1F4E79;color:#fff;border-radius:6px;font-size:12px;font-weight:600;text-decoration:none">
+    &#128194; 個人簡報原始檔（Google Drive）
+  </a>
+  <a href="https://drive.google.com/drive/u/0/folders/18-SrS5pTq-i4zdi9I8SM6SD0Yo8-74X2" target="_blank" style="display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:#C00000;color:#fff;border-radius:6px;font-size:12px;font-weight:600;text-decoration:none">
+    &#128194; 分組報告原始檔（Google Drive）
+  </a>
+</div>
+
+<div class="stats-row">
+  <div class="stat"><div class="stat-n" style="color:#1F4E79">35</div><div class="stat-l">簡報總數</div></div>
+  <div class="stat"><div class="stat-n" style="color:#276221">31</div><div class="stat-l">有效分析</div></div>
+  <div class="stat"><div class="stat-n" style="color:#9C5700">7</div><div class="stat-l">AI應用類型</div></div>
+  <div class="stat"><div class="stat-n" style="color:#9C0006">31</div><div class="stat-l">消防類推項目</div></div>
+</div>
+
+<div class="filter-row">
+  <label>篩選類別：</label>
+  <select id="catFilter" onchange="filterTable()">
+    <option value="">全部類別</option>
+    <option value="知識管理">知識管理/RAG</option>
+    <option value="流程自動化">流程自動化</option>
+    <option value="智慧審查">智慧審查</option>
+    <option value="輿情監測">輿情監測</option>
+    <option value="健康安全">健康安全</option>
+    <option value="交通安全">交通安全</option>
+    <option value="智慧客服">智慧客服</option>
+  </select>
+  <label>困難程度：</label>
+  <select id="diffFilter" onchange="filterTable()">
+    <option value="">全部</option>
+    <option value="低">低（易導入）</option>
+    <option value="中">中（需規劃）</option>
+    <option value="高">高（需資源）</option>
+  </select>
+  <label>簡報來源：</label>
+  <select id="srcFilter" onchange="filterTable()">
+    <option value="">全部</option>
+    <option value="個人">個人簡報</option>
+    <option value="分組">分組報告</option>
+  </select>
+  <span id="rowCount" class="count"></span>
+</div>
+
+<div class="scroll-wrap">
+<table id="mainTable">
+<thead>
+<tr>
+  <th style="width:75px">編號<br>單位</th>
+  <th style="width:130px">AI應用主題</th>
+  <th style="width:80px">類別</th>
+  <th style="width:160px">主要痛點摘錄</th>
+  <th style="width:160px">AI解決方案</th>
+  <th style="width:55px">困難<br>程度</th>
+  <th style="width:170px">困難點評估</th>
+  <th style="width:170px">建議解決方案</th>
+  <th style="width:180px">消防局類推適用業務</th>
+</tr>
+</thead>
+<tbody id="tableBody"></tbody>
+</table>
+</div>
+
+<script>
+const rows = [
+  {src:"個人",id:"A1",org:"苗栗水利處\n何明龍",topic:"水利工程稽查\nAI Co-pilot",cat:"智慧審查",pain:"稽查仰賴人工登打、法規散落、新進人員知識斷層",ai:"OCR自動生成稽查紀錄＋RAG法規庫＋三階段Co-pilot",diff:"中",diffN:["RAG建置需大量法規文件整備","OCR在現場惡劣環境準確率待驗證"],sol:["先以NotebookLM建立法規問答原型","現場照片以結構化表單輔助減少OCR依賴"],fire:["消防安全檢查紀錄自動生成","火場稽查照片OCR記錄","消防法規即時查詢助手"]},
+  {src:"個人",id:"A2",org:"基隆都發處\n魏靜怡",topic:"科技園區開發\n智能溝通平台",cat:"流程自動化",pain:"地主資訊不透明、補償落差大、重劃搬遷焦慮",ai:"數位儀表板即時公開＋AI媒合配地模式＋即時回應諮詢窗口",diff:"高",diffN:["跨部門資料整合難度高","地主信任建立非技術問題"],sol:["先建立單一資訊公開頁面","AI客服先以FAQ機器人試行"],fire:["重大災後居民安置資訊公開","災民補償諮詢AI助手"]},
+  {src:"個人",id:"A4",org:"南投環保局\n柯昱濠",topic:"環保局\nAI智慧助理",cat:"知識管理",pain:"人員異動頻繁、業務知識難留存、民眾諮詢耗費人力",ai:"RAG＋Skill技能系統＋環保法規知識庫",diff:"低",diffN:["需持續維護知識庫文件","回答準確度仍需人工審核"],sol:["以NotebookLM快速建立原型","設定定期文件更新SOP"],fire:["消防業務Q&A知識庫（法規/SOP）","新進人員業務導引系統","民眾119常見問題AI回覆"]},
+  {src:"個人",id:"A5",org:"雲林農業處\n林承樺",topic:"農業補貼申請\n智慧初審",cat:"智慧審查",pain:"補助文件繁多、人工初審費時、審查進度不透明",ai:"OCR文件檢核＋資格自動比對＋智慧摘要＋進度儀表板",diff:"中",diffN:["需與農委會資料庫介接","資格判斷涉及法規複雜度"],sol:["先處理格式核對（勾稽）部分","資格比對與正式系統整合後期再做"],fire:["消防器材補助申請初審","消防安全計畫書格式審核","消防設備檢修申報智慧審查"]},
+  {src:"個人",id:"A6",org:"台東消防局\n沈煒翔",topic:"iCare勤前\n健康管理系統",cat:"健康安全",pain:"勤前健康填報紙本耗時、健康異常無即時預警、主管批次審核費時",ai:"30秒PWA行動填報＋Claude AI三色燈健康判斷＋異常自動預警",diff:"低",diffN:["消防員填報意願需透過主管推動","需訂定健康門檻標準"],sol:["以現有LINE官方帳號建立填報入口","從值班主管審核介面優先建置"],fire:["勤前健康管理（直接適用）","長期健康數據追蹤分析","高風險人員出勤管理"]},
+  {src:"個人",id:"B3",org:"金門縣政府\n張益華",topic:"資安表單自動化\nAI智慧檢核",cat:"流程自動化",pain:"表單格式混亂（60%時間確認）、100%仰賴肉眼核對",ai:"AI公文白話化＋語意映射對齊＋RPA自動填報＋NLP問答機器人",diff:"中",diffN:["RPA需依賴穩定網頁介面（政府系統常改版）","NLP訓練需大量問答語料"],sol:["先從AI邏輯糾錯入手（不需RPA）","問答機器人以NotebookLM試行"],fire:["消防年度稽查填報自動化","消防安全設備檢查表格式檢核","跨機關消防資料彙整"]},
+  {src:"個人",id:"B4",org:"雲林縣政府\n宋振嘉",topic:"YunlinGPT\n機關知識平台",cat:"知識管理",pain:"知識散落各系統、離職帶走隱性知識、重複查詢耗資源",ai:"地端部署RAG知識平台＋跨局處搜尋＋整合SSO帳號權限",diff:"高",diffN:["地端部署需IT基礎建設投資","跨局處權限管理複雜"],sol:["先以雲端版（Claude/ChatGPT企業版）試行","再評估地端部署必要性"],fire:["消防局搶救SOP知識共享平台","搶救作業SOP即時查詢","火災案例知識庫"]},
+  {src:"個人",id:"B6",org:"嘉義市政府\n蔡育勝",topic:"AI資安助理\n智慧告警篩選",cat:"健康安全",pain:"告警暴增、人工查核效率低、資安人才短缺",ai:"ML智慧告警篩選＋自動化初判分類＋APT攻擊預警",diff:"高",diffN:["ML模型需大量標記告警訓練資料","資安領域需專業人員導入與維護"],sol:["先從規則式過濾入手降噪","委託資安廠商提供MSSP服務並整合AI分析"],fire:["消防局資安防護強化","消防調度系統安全監控","119系統異常告警管理"]},
+  {src:"個人",id:"C2",org:"桃園秘書處\n戴宇",topic:"n8n自動化\n輿情監測",cat:"輿情監測",pain:"輿情仰賴人工瀏覽、關鍵資訊難快速萃取、緊急事件反應慢",ai:"n8n串接GPT-4o-mini＋Jina AI文字清洗＋Webhook一鍵觸發＋推播通知",diff:"低",diffN:["需維護n8n工作流程（技術門檻中等）","API費用需編列預算"],sol:["以Make.com或n8n雲端版降低部署難度","與新聞監測服務整合"],fire:["重大火災/災害輿情自動彙整","消防局媒體報導即時追蹤","敏感事件輿情預警"]},
+  {src:"個人",id:"C3",org:"新竹縣政府\n張愷容",topic:"AI主動預警\n輿情系統",cat:"輿情監測",pain:"無法24小時監測、發現滯後錯失回應時機、大量資料難整理",ai:"AI語意分析＋情感分析引擎＋異常偵測預警＋智慧摘要生成",diff:"中",diffN:["語意分析需配合繁體中文模型","情感偵測準確率受網路用語影響"],sol:["先以現成輿情工具（如OpView）整合AI摘要","針對消防特定關鍵字設定告警"],fire:["消防隊負面輿情預警","火災事故媒體回應準備","重大災害輿情即時掌握"]},
+  {src:"個人",id:"C4",org:"嘉義縣政府\n陳男進",topic:"保證金智慧\n管理系統",cat:"流程自動化",pain:"手動追蹤到期日焦慮、資訊散落Excel紙本、人員離職歷史無法追查",ai:"線上核定取代手動建檔＋多重預警通知＋數位知識資產化一鍵報表",diff:"低",diffN:["現有採購系統介接需IT配合","多重通知需維護聯絡人清單"],sol:["以現有公文系統掛載到期預警模組","Excel+Power Automate先行試驗"],fire:["消防設備維護保固到期追蹤","消防安全檢查期限管理","消防器材採購保證追蹤"]},
+  {src:"個人",id:"C5",org:"宜蘭員山鄉公所\n林吳億",topic:"智慧人事排程\n新進人員導航",cat:"知識管理",pain:"人事SOP散落5000份文件、年度排程節點繁瑣易遺漏、不同身分規定混淆",ai:"NotebookLM建立人事知識庫＋AI自動化排程＋動態流程圖＋身分識別路由",diff:"低",diffN:["NotebookLM文件上傳量有限制","不同人員類別路由需持續更新"],sol:["以NotebookLM建立消防人事Q&A","排程部分以Google Calendar+提醒自動化"],fire:["消防人員排班/輪值智慧建議","新進消防員業務導引系統","年度訓練/複訓期限追蹤"]},
+  {src:"個人",id:"C6",org:"彰化地方稅務局\n陳建翔",topic:"智慧退稅\nAI審核助手",cat:"智慧審查",pain:"90%退件率、人工電話疲勞解釋、缺乏即時資料比對",ai:"AI表單辨識＋OCR文件辨識＋補件通知生成＋退稅預測＋法規諮詢",diff:"中",diffN:["OCR辨識準確率影響退件率","需與財稅資料庫介接驗證"],sol:["先聚焦補件通知自動化（立竿見影）","OCR辨識引入第三方服務（Azure/Google）"],fire:["消防安全計畫書補件自動通知","消防設備申請進度查詢","消防罰鍰繳納提醒系統"]},
+  {src:"個人",id:"D1",org:"臺中社會局\n徐逢謙",topic:"RPA+AI\n文書自動化",cat:"流程自動化",pain:"日常公文消耗50%工時、業務量年增40.4%但人力不增",ai:"IPA智慧管線：RPA收文＋AI組目＋無縫匯出（BCR 9.39倍）",diff:"中",diffN:["RPA維護需IT人員支援","公文系統介面改版會破壞RPA流程"],sol:["從最高頻重複作業先試行RPA","IPA平台先以試辦採購評估"],fire:["火災案件報告自動彙整歸檔","消防統計月報自動生成","公文收發分類自動化"]},
+  {src:"個人",id:"D2",org:"臺北衛生局\n蔡筱妘",topic:"外籍看護申審\nAI優化",cat:"智慧客服",pain:"民眾詢問量大（60%+工時在基礎問答）、承辦人常遭陳情",ai:"AI智慧客服FAQ分流＋OCR資格預判＋案件進度主動通知＋RAG查案助手",diff:"中",diffN:["多語言客服較複雜","案件進度查詢需與審查系統介接"],sol:["先上線FAQ聊天機器人分流基礎問題","進度通知以SMS/LINE先行"],fire:["消防安全申請案件進度查詢","消防演練申請FAQ智慧客服","民眾火災保險諮詢引導"]},
+  {src:"個人",id:"D3",org:"新竹縣政府\n邱玠瑋",topic:"急難救助\n虛擬承辦人",cat:"智慧審查",pain:"單案耗時3小時、人員更迭知識斷層、審核標準因人而異",ai:"OCR自動掃描防呆＋AI客觀審核助理＋知識庫共享傳承（工時縮減83%）",diff:"低",diffN:["急難救助個案具敏感性需保護隱私","AI判斷仍需人工複核確認"],sol:["以NotebookLM建立審核基準知識庫","OCR引入Azure Document Intelligence"],fire:["消防人員職災補助審查輔助","消防救助案件資格初審","受災民眾救助申請審核"]},
+  {src:"個人",id:"D4",org:"南投衛生局\n吳玲玲",topic:"AI個人化\n社會處方平台",cat:"健康安全",pain:"長輩健康數據分散無法整合、高風險個案無法及早辨識",ai:"LLM整合生理數據＋風險分析＋個人化社區處方推薦",diff:"高",diffN:["醫療數據整合涉及隱私法規","LLM醫療建議準確性需醫師審核"],sol:["先做數據可視化儀表板不做AI處方","與醫療機構合作確保建議合規"],fire:["消防員健康風險預測分析","高齡消防員職業健康管理","消防員心理健康預警系統"]},
+  {src:"個人",id:"D5",org:"臺中衛生局\n林巽偉",topic:"AI備詢智慧化\n議員質詢助理",cat:"知識管理",pain:"70%時間耗在低值資料搜尋、5人幕僚24小時備戰",ai:"RAG三階段Gemini引擎（萃取→關聯→生成）＋雙軌核對防呆",diff:"低",diffN:["需持續更新議員關切議題庫","AI生成內容仍需主管審核把關"],sol:["以Gemini/Claude建立機關統計數據知識庫","設計draft→review→finalize工作流"],fire:["議員質詢消防業務備詢助手","消防業務說明資料快速生成","消防預算執行摘要AI生成"]},
+  {src:"個人",id:"D6",org:"屏東縣政府\n曾迺婷",topic:"住宿補助案件\n智慧審查平台",cat:"智慧審查",pain:"每年4437件、人工審查每件150分鐘、補件追蹤耗能耗心",ai:"線上申請＋OCR文件辨識＋AI資格比對＋補件追蹤儀表板（縮減83%）",diff:"中",diffN:["長照等級資格比對需與衛福部系統介接","OCR辨識醫療文件準確度需驗證"],sol:["先建線上申請替代紙本（立即見效）","OCR引入後再做自動資格比對"],fire:["消防傷亡撫卹申請智慧審查","消防員職災案件資格比對","消防補助案件進度管理"]},
+  {src:"個人",id:"E1",org:"高雄都發局\n邱毓權",topic:"AI Agent\n都市設計審議",cat:"智慧審查",pain:"每年200人日耗於初審、案件審議天數延長為原來4.8倍",ai:"AI Agent自主審查：OCR+Vision+RAG+語音辨識（已有97127條審查意見入庫）",diff:"高",diffN:["多模態AI整合技術複雜","格式審查AI與人工專業判斷分工需明確"],sol:["先從格式檢核（最低風險）切入","語音會議紀錄先單獨試行"],fire:["消防設備圖說審查輔助","消防安全計畫審核自動格式檢查","消防審議會議紀錄自動生成"]},
+  {src:"個人",id:"E2",org:"彰化工務處\n洪玉芳",topic:"交通安全\n數據精煉廠",cat:"交通安全",pain:"每年3萬餘人死傷、8大數據源混亂難派工",ai:"8大數據源整合＋AI地圖風險分類＋精準派工行動建議",diff:"高",diffN:["跨機關交通數據整合政治難度高","AI派工建議與實際施工資源需搭配"],sol:["先從事故熱點可視化切入","與警察局交通數據共享MOU優先談判"],fire:["消防車輛事故熱點分析","救援路線最佳化建議","火災出動路線風險評估"]},
+  {src:"個人",id:"E3",org:"嘉義縣建設處\n陳思良",topic:"智慧交通安全\n黃金三箭",cat:"交通安全",pain:"道路死亡事故創歷史新高、缺乏跨域整合機制",ai:"AI熱點預測平台＋通學安全走廊系統＋民眾LINE Bot通報",diff:"中",diffN:["AI預測模型需持續以事故數據更新","LINE Bot報修需有後端派工系統接應"],sol:["LINE Bot通報先行（無需AI即可建置）","熱點預測以現有事故資料訓練"],fire:["消防救援道路阻礙通報LINE Bot","消防車輛行駛熱點風險標示","火災易發區域預測分析"]},
+  {src:"個人",id:"E4",org:"臺南市政府\n黃冠程",topic:"訴願答辯\nAI草稿生成器",cat:"流程自動化",pain:"20日法定死線、10小時/件、70%時間耗於格式排版找法規",ai:"四段論法AI草稿生成（萃取爭點→關聯法規→生成答辯→格式輸出）",diff:"低",diffN:["AI生成法律文件需律師/法務審核","法規資料庫需保持最新版本"],sol:["以Claude/Gemini直接試作草稿","建立消防相關法規向量資料庫"],fire:["消防處分訴願答辯草稿生成","消防稽查裁罰法規即時查詢","行政訴訟答辯輔助"]},
+  {src:"個人",id:"E5",org:"臺中都發局\n方成楓",topic:"AI法規檢索\nRAG小助手",cat:"知識管理",pain:"建照審查每年損失3125工時在搜尋法規（5分鐘/次）",ai:"RAG法規搜索引擎（法規+函釋+案例+規正意見）自然語言查詢→30秒",diff:"低",diffN:["消防法規更新頻繁需定期同步","RAG回答需驗證確保不引用廢止法規"],sol:["以NotebookLM建立消防法規RAG原型","設定法規更新觸發重新索引機制"],fire:["消防法規即時查詢系統（直接適用）","消防安全設備設置標準查詢","消防函釋與判例知識庫"]},
+  {src:"個人",id:"E6",org:"新北工務局\n譚羽文",topic:"AI工務\n虛擬師傅",cat:"知識管理",pain:"5年682人離職知識斷層、1人兼工務會議+防災兩重責",ai:"AI 25天工務會議自動化＋30天防災智慧監控（整合LINE/EMIS多源數據）",diff:"中",diffN:["整合LINE+EMIS需API授權協商","AI防災建議需與現有指揮體系整合"],sol:["先做會議紀錄AI自動整理（低風險）","EMIS整合後期再做"],fire:["消防救災指揮會議AI紀錄","防救災情資多源整合（LINE+EMIS+119）","災害應變公文自動生成"]},
+  {src:"個人",id:"F1",org:"高市警局\n吳俊諗",topic:"AI Agent輔助\n警政智慧決策",cat:"輿情監測",pain:"365天人工監控耗費262萬+/年、重複資料無法去重",ai:"MD5去重機制＋AI輿情蒐整＋智慧派工＋新聞稿自動生成",diff:"中",diffN:["輿情爬蟲需定期維護（網站改版）","自動新聞稿仍需人工審核避免錯誤"],sol:["先以現成輿情API節省爬蟲維護","新聞稿生成作為初稿助手"],fire:["重大火災輿情即時蒐整","消防局新聞稿AI初稿生成","緊急事件媒體回應準備"]},
+  {src:"分組",id:"G1",org:"分組第一組",topic:"智慧農業補助\n初審AI賦能",cat:"智慧審查",pain:"100件申請人工核對龐大、5位委員評分一致性問題、Excel手動追蹤延遲",ai:"OCR+NLP自動核檢＋智慧補件追蹤＋5個AI Agent串聯節點（準確率90%）",diff:"中",diffN:["AI Agent串聯節點複雜度高","90%準確率仍有10%需人工確認"],sol:["先從補件通知自動化切入（最小可行）","AI核檢與人工並行驗證準確率"],fire:["消防設施改善補助案件初審","消防器材採購補助資格審核","消防業務計畫初審輔助"]},
+  {src:"分組",id:"G2",org:"分組第二組",topic:"1999智慧客服\n轉型計畫",cat:"智慧客服",pain:"話務員手動紀錄、人工搜尋FAQ耗時、人工派案準確度不一、情緒負擔重",ai:"STT語音轉文字+自動摘要＋RAG知識庫搜尋＋AI智能派案＋情緒辨識輔助",diff:"中",diffN:["STT台灣腔繁體中文準確率需驗證","AI派案需與現有系統整合"],sol:["先從通話自動摘要（STT）試行","派案邏輯以規則引擎先替代AI"],fire:["119報案語音自動記錄與摘要","消防派遣AI輔助建議","救援案件分類自動化"]},
+  {src:"分組",id:"G4",org:"分組第四組",topic:"文書作業智慧化\nRPA+AI整合",cat:"流程自動化",pain:"文書重複作業耗費大量人力，缺乏自動化流程",ai:"IPA智慧管線：RPA文書自動化＋AI辨識整合（Intelligent Lens平台）",diff:"中",diffN:["RPA需穩定的系統介面","導入需採購IPA平台授權"],sol:["先評估採購IPA平台（Intelligent Lens）","試辦最高頻文書作業"],fire:["消防年度報告自動編製","消防稽查公文批次產出","消防統計數據自動填報"]},
+  {src:"分組",id:"G5",org:"分組第五組",topic:"AI Agent好厝隴\n建築審查",cat:"智慧審查",pain:"建築/住宅審查塞車：延遲、長週期、高成本的惡性循環",ai:"AI Agent協助審查突破惡性循環（三階段推廣：POC→試辦→全面佈署）",diff:"高",diffN:["建築審查AI需通過法規授權","多階段大型採購程序耗時"],sol:["先從格式合規檢查試辦POC","與都市發展局合作聯合試行"],fire:["消防設備竣工審查輔助","消防安全計畫書格式合規AI檢查","消防建管聯合審查智慧化"]},
+  {src:"分組",id:"G6",org:"分組第六組",topic:"AI Agent輔助\n警政智慧決策",cat:"輿情監測",pain:"人力監控成本262-524萬/年、重複資料耗資源、人工調度效率低",ai:"AI Agent輔助警政治安交通突發事件＋MD5去重＋智慧輿情蒐整",diff:"中",diffN:["多元數據源爬蟲維護工作量大","AI決策建議需融入現有指揮程序"],sol:["以現成新聞API為資料源（減少爬蟲維護）","先試行輿情摘要再做決策建議"],fire:["消防緊急事件輿情即時偵測","消防調度智慧建議輔助","重大災害新聞稿AI生成"]},
+];
+
+const DIFF_CLASS={"低":"badge-low","中":"badge-mid","高":"badge-high"};
+
+function buildRow(r){
+  return `<tr data-cat="${r.cat}" data-diff="${r.diff}" data-src="${r.src}">
+    <td><div class="td-id">${r.id}</div><div class="td-org" style="white-space:pre-line;font-size:11px;color:#555">${r.org}</div></td>
+    <td><div class="td-topic" style="white-space:pre-line">${r.topic}</div></td>
+    <td><span class="tag cat-${r.cat}">${r.cat}</span></td>
+    <td style="font-size:11px;color:#333">${r.pain}</td>
+    <td style="font-size:11px;color:#333">${r.ai}</td>
+    <td style="text-align:center"><span class="tag ${DIFF_CLASS[r.diff]}">${r.diff}</span></td>
+    <td><ul class="notes diff">${r.diffN.map(x=>`<li>${x}</li>`).join("")}</ul></td>
+    <td><ul class="notes sol">${r.sol.map(x=>`<li>${x}</li>`).join("")}</ul></td>
+    <td><ul class="notes fire">${r.fire.map(x=>`<li>${x}</li>`).join("")}</ul></td>
+  </tr>`;
+}
+
+function filterTable(){
+  const cat=document.getElementById("catFilter").value;
+  const diff=document.getElementById("diffFilter").value;
+  const src=document.getElementById("srcFilter").value;
+  const trs=document.querySelectorAll("#tableBody tr:not(.group-header)");
+  let n=0;
+  trs.forEach(tr=>{
+    const show=(!cat||tr.dataset.cat===cat)&&(!diff||tr.dataset.diff===diff)&&(!src||tr.dataset.src===src);
+    tr.style.display=show?"":"none";
+    if(show)n++;
+  });
+  document.getElementById("rowCount").textContent="顯示 "+n+" 筆";
+}
+
+const tbody=document.getElementById("tableBody");
+tbody.innerHTML=`<tr class="group-header"><td colspan="9">▶ 個人簡報（26份）</td></tr>`
+  +rows.filter(r=>r.src==="個人").map(buildRow).join("")
+  +`<tr class="group-header"><td colspan="9">▶ 分組報告（5份）</td></tr>`
+  +rows.filter(r=>r.src==="分組").map(buildRow).join("");
+filterTable();
+</script>
+</body>
+</html>
